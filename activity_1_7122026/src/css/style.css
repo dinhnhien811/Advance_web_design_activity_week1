@@ -1,0 +1,158 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    color: #333;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+header h1 {
+    width: max-content;
+    margin: 0;
+    padding-bottom: 0.3rem;
+    border-bottom: 2px solid currentColor;
+    font-size: 1.25rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+header nav {
+    flex: 1;
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-evenly;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: #47728f;
+    text-decoration: none;
+}
+
+.noi-dung {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+    padding: 0.5rem 0.9rem;
+}
+
+.danh-sach-san-pham {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+}
+
+.san-pham img {
+    display: block;
+    width: 100%;
+    height: 315px;
+    object-fit: cover;
+}
+
+.san-pham h2 {
+    margin: 0.75rem 0;
+    font-size: 1rem;
+    font-weight: normal;
+}
+
+.san-pham hr {
+    border: 0;
+    border-top: 1px solid #eee;
+}
+
+.gia {
+    margin: 1rem 0 0.4rem;
+    font-weight: bold;
+}
+
+.quang-ba {
+    position: relative;
+    min-height: 460px;
+    overflow: hidden;
+    display: grid;
+    place-items: center;
+    color: white;
+    text-align: center;
+}
+
+
+.quang-ba img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    object-fit: cover;
+}
+
+.quang-ba h2,
+.quang-ba button {
+    position: absolute;
+    z-index: 2;
+}
+
+.quang-ba h2 {
+    top: 39%;
+    margin: 0;
+    font-size: 1.8rem;
+    font-weight: normal;
+}
+
+button {
+    border: 0;
+    background-color: #e72d27;
+    color: white;
+    cursor: pointer;
+    padding: 0.8rem 1.5rem;
+}
+
+.quang-ba button {
+    top: 61%;
+    font-weight: bold;
+}
+
+.san-pham button {
+    display: block;
+    margin-left: auto;
+}
+
+@media (max-width: 700px) {
+    header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    header nav {
+        width: 100%;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        gap: 0.8rem;
+        justify-content: flex-start;
+    }
+
+    .noi-dung {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .danh-sach-san-pham {
+        grid-template-columns: 1fr;
+    }
+}
