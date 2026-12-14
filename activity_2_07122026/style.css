@@ -55,6 +55,26 @@ nav ul li a {
 
 
 /* Thanh tìm kiếm bo tròn */
+/* Nhóm bên phải header (Icon + Tìm kiếm) */
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+/* Xóa kiểu mặc định của button bọc icon */
+.header-right span button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: #111;
+    padding: 4px;
+    display: flex;
+    align-items: center;
+    transition: opacity 0.2s ease;
+}
+
 .tim-kiem {
     display: flex;
     align-items: center;
